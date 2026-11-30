@@ -1,0 +1,131 @@
+.story-visual {
+  isolation: isolate;
+  background: #d3e6dc;
+  box-shadow: 18px 20px 0 #edf1e8;
+}
+
+.story-photo {
+  z-index: 0;
+  object-fit: cover;
+  object-position: 72% 50%;
+  transform: scale(1.02);
+}
+
+.story-photo-wash {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 38%, rgb(16 43 58 / 68%) 100%);
+}
+
+.story-photo-label {
+  position: absolute;
+  z-index: 2;
+  left: 28px;
+  bottom: 28px;
+  display: grid;
+  gap: 2px;
+  color: #fff;
+}
+
+.story-photo-label span {
+  color: #f0d8a5;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.story-photo-label strong {
+  font-family: var(--display);
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 500;
+}
+
+.story-stamp {
+  z-index: 2;
+  box-shadow: 0 8px 24px rgb(16 43 58 / 18%);
+}
+
+.product-art {
+  height: 195px;
+  isolation: isolate;
+  background: #e9f0e9;
+}
+
+.product-art img {
+  z-index: 1;
+  object-fit: cover;
+  transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+}
+
+.product-card:hover .product-art img {
+  transform: scale(1.045);
+}
+
+.product-art:before {
+  z-index: 0;
+}
+
+.product-sheen {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.product-info {
+  padding: 23px 24px 25px;
+}
+
+.krishna-cinematic {
+  isolation: isolate;
+}
+
+.krishna-cinematic > img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.krishna-cinematic-wash {
+  z-index: 1;
+}
+
+.krishna-orbit,
+.krishna-cinematic-label,
+.krishna-cinematic-note {
+  z-index: 2;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #b58b45;
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .story-photo-label {
+    left: 20px;
+    bottom: 21px;
+  }
+
+  .story-stamp {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .product-art {
+    height: 190px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .product-art img {
+    transition: none;
+  }
+}

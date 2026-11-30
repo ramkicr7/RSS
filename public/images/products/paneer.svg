@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="45" y1="0" x2="589" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#E9F0E2"/><stop offset="1" stop-color="#CBD9BE"/></linearGradient>
+    <linearGradient id="bowl" x1="216" y1="205" x2="427" y2="291" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFDF8"/><stop offset="1" stop-color="#DCDCCC"/></linearGradient>
+    <linearGradient id="cheese" x1="268" y1="151" x2="385" y2="246" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF8E3"/><stop offset="1" stop-color="#E8DAB8"/></linearGradient>
+    <filter id="shadow" x="176" y="259" width="292" height="61" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v360H0z"/>
+  <circle cx="136" cy="91" r="66" fill="#F9F5E9" fill-opacity=".8"/>
+  <path d="M0 289c111-25 213 6 317 0 135-8 209-12 323 5v66H0z" fill="#B2C4A5"/>
+  <ellipse cx="320" cy="295" rx="126" ry="14" fill="#637451" fill-opacity=".28" filter="url(#shadow)"/>
+  <path d="M210 216c12 50 54 80 110 80s98-30 110-80" fill="url(#bowl)" stroke="#A3A995" stroke-width="4"/>
+  <ellipse cx="320" cy="215" rx="112" ry="31" fill="#F7F5E8" stroke="#A3A995" stroke-width="4"/>
+  <path d="m256 170 34-28 46 8-3 53-47 17-34-17 4-33Z" fill="url(#cheese)" stroke="#CFBE9C" stroke-width="3"/>
+  <path d="m333 158 37-23 42 13-5 50-47 17-31-12 4-45Z" fill="#F4EAD1" stroke="#CFBE9C" stroke-width="3"/>
+  <path d="m291 203 39-26 43 12-2 47-48 15-35-15 3-33Z" fill="#EFE3C8" stroke="#CFBE9C" stroke-width="3"/>
+  <path d="m256 170 30 9 0 41m47-62 28 12-1 33m-69 0 31 10 1 38" stroke="#FFFDF3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M154 229c4-26 21-42 45-46-1 25-16 42-45 46Z" fill="#729267"/>
+  <path d="M160 226c12-15 23-26 35-34" stroke="#E9EFDB" stroke-width="3" stroke-linecap="round"/>
+  <path d="M433 228c5-25 21-40 44-43-1 24-16 40-44 43Z" fill="#729267"/>
+  <path d="M439 225c12-14 23-25 34-32" stroke="#E9EFDB" stroke-width="3" stroke-linecap="round"/>
+</svg>

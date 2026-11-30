@@ -1,0 +1,230 @@
+:root {
+  --ink: #102958;
+  --blue: #50aeee;
+  --blue-deep: #13558b;
+  --paper: #d6efff;
+  --cream: #c5e8ff;
+  --muted: #325672;
+  --gold: #78551c;
+  --line: #83bfdf80;
+  --blue-glass: linear-gradient(145deg, #daefffe8, #bce3fbe0);
+}
+
+body {
+  background: var(--paper);
+}
+
+.dairy-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 78% 14%, #01abfd47, transparent 49%),
+    radial-gradient(ellipse at 15% 84%, #50aeee53, transparent 52%),
+    linear-gradient(135deg, #dff3ff, #c6eaff 55%, #b4dfff);
+}
+
+main {
+  isolation: isolate;
+}
+
+.dairy-reflection {
+  position: absolute;
+  inset: -12%;
+  background:
+    radial-gradient(ellipse at 23% 23%, #f2fbffb8, transparent 29%),
+    radial-gradient(ellipse at 68% 72%, #a5eaffb5, transparent 38%),
+    linear-gradient(118deg, transparent 38%, #e6f7ff76 49%, transparent 62%);
+}
+
+.peacock-feather,
+.peacock-pointer {
+  background: url('/images/peacock-feather.webp') center / contain no-repeat;
+}
+
+.peacock-feather {
+  display: inline-block;
+  width: var(--feather-size);
+  height: var(--feather-size);
+  flex: none;
+  transition: transform 200ms ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(a, button):is(:hover, :focus-visible) > .peacock-feather {
+    transform: translateX(2px) rotate(12deg);
+  }
+}
+
+.peacock-pointer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  width: 56px;
+  height: 56px;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.peacock-pointer[data-visible] {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .peacock-pointer {
+    display: none;
+  }
+}
+
+.flow-feather {
+  margin-left: auto;
+}
+
+.feather-sideline {
+  position: absolute;
+  inset-block: 0;
+  width: clamp(56px, 12vw, 180px);
+  opacity: .28;
+}
+
+.feather-sideline-left {
+  left: 0;
+}
+
+.feather-sideline-right {
+  right: 0;
+  scale: -1 1;
+  animation-delay: -5s;
+}
+
+.feather-sideline .peacock-feather {
+  position: absolute;
+  left: -22%;
+  top: 18%;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  rotate: 18deg;
+}
+
+.feather-sideline .peacock-feather + .peacock-feather {
+  left: 8%;
+  top: 63%;
+  width: 58%;
+  rotate: -20deg;
+}
+
+.feather-sideline-right .peacock-feather {
+  top: 33%;
+}
+
+.feather-sideline-right .peacock-feather + .peacock-feather {
+  top: 77%;
+}
+
+.site-header {
+  position: sticky;
+  background: #c9eaffd9;
+  border-bottom: 1px solid #70b6de66;
+  backdrop-filter: blur(16px);
+}
+
+.hero {
+  padding-top: clamp(40px, 6vw, 90px);
+}
+
+section[id] {
+  scroll-margin-top: 100px;
+}
+
+.nav-links {
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.site-header a:focus-visible,
+.site-header button:focus-visible,
+.footer-links a:focus-visible {
+  outline: 2px solid var(--blue-deep);
+  outline-offset: 5px;
+}
+
+.hero-art {
+  background:
+    radial-gradient(ellipse at 36% 16%, #dcf6ff, transparent 58%),
+    linear-gradient(145deg, #a5eaff, #50aeee 76%, #318dd0);
+}
+
+.trust-strip,
+.why-section,
+.enquire-section,
+.krishna-story {
+  background: linear-gradient(120deg, #a9dafb55, #e2f5ff42, #80c6f44d);
+}
+
+.product-card,
+.tradition-card,
+.enquire-form-wrap {
+  background: var(--blue-glass);
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 28px #18588915;
+}
+
+.pillar-icon,
+.enquire-form-wrap input,
+.enquire-form-wrap select,
+.enquire-form-wrap textarea {
+  background: #d8efff;
+  border-color: var(--line);
+}
+
+.krishna-cinematic {
+  box-shadow: 18px 18px 0 #78bae86b;
+}
+
+.experience-band,
+.footer {
+  background: linear-gradient(125deg, #12376b, #124e80);
+}
+
+.footer-links > div {
+  flex-flow: row wrap;
+  gap: 12px 25px;
+}
+
+.footer-links a {
+  font-size: 14px;
+}
+
+.footer-links a:focus-visible {
+  outline-color: #a5eaff;
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    background: #d0ecff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+
+  section[id] {
+    scroll-margin-top: 85px;
+  }
+
+  .feather-sideline {
+    opacity: .15;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .krishna-cinematic img {
+    animation: none;
+  }
+}
