@@ -1,8 +1,7 @@
-type Scene = 'family' | 'study' | 'table';
+type Scene = 'family' | 'table';
 
 const descriptions = {
-  family: 'A silver-haired mother and her adult son standing together beside their first milk can',
-  study: 'An open notebook and laptop with a data chart beside a dairy ledger',
+  family: 'A woman standing beside a milk can',
   table: 'Milk pouring into a glass beside a bowl of curd and cubes of paneer',
 };
 
@@ -19,16 +18,6 @@ export function AboutStoryArt({ scene }: { scene: Scene }) {
       {scene === 'family' && (
         <>
           <path d="M55 264q27-38 68-21 25-41 69-15v100H55Zm253 11q45-67 117-19v72H308Z" fill="#91abad" opacity=".45" />
-          <g className="about-art-enter">
-            <path d="M201 313q-2-106 33-131l39-19 42 1q45 17 55 64l13 85Z" fill="#f9e5b3" />
-            <path d="M271 158v34l18 21 28-23-4-34Z" fill="#ba7957" />
-            <path d="m261 176 28 37-18 16-20-44m70-11-32 39 21 13 24-45" fill="#fff0cd" />
-            <path d="M289 214v100m41-75h20v21h-20" fill="none" stroke="#bc9b6a" strokeWidth="2" />
-            <path d="M246 114q0-53 45-57 42-2 49 41l-2 35q-9 42-42 43-30-1-43-40Z" fill="#c88763" />
-            <path d="M246 130q-18-47 10-67 22-24 54-12 28 5 38 35l-13 28-9-27q-20 12-59 8l-9 37Z" fill="#233945" />
-            <path d="M273 144q24 13 48-2-7 30-25 30-17 0-23-28Z" fill="#35424a" />
-            <path d="M273 115h8m22 0h8m-22 31q7 6 14 0" fill="none" stroke="#253643" strokeWidth="2.5" strokeLinecap="round" />
-          </g>
           <g className="about-art-enter about-art-delay">
             <path d="M88 320q0-76 33-104l34-21 47 1q43 15 61 124Z" fill="#234f67" />
             <path d="m121 216 39-21 58 125h-51Z" fill="#63858b" />
@@ -50,32 +39,6 @@ export function AboutStoryArt({ scene }: { scene: Scene }) {
             <path d="M333 250h37v18l14 15v47q-35 11-71 0v-47l20-15Z" fill="#b4c9c3" stroke="#5c848a" strokeWidth="3" />
             <path d="M324 283v42m48-42v43m-60-13q38 8 73 0" fill="none" stroke="#eaf0d9" strokeWidth="3" />
             <ellipse cx="351" cy="251" rx="23" ry="7" fill="#e8ead4" stroke="#5c848a" strokeWidth="3" />
-          </g>
-        </>
-      )}
-
-      {scene === 'study' && (
-        <>
-          <path d="M75 263v-90m24 90v-60m314 60v-79" stroke="#c4d6d3" strokeWidth="2" />
-          <ellipse cx="254" cy="343" rx="174" ry="20" fill="#72999c" opacity=".3" />
-          <g className="about-art-enter">
-            <rect x="114" y="109" width="252" height="172" rx="12" fill="#193b50" />
-            <rect x="126" y="121" width="228" height="145" rx="5" fill="#e6efdf" />
-            <path d="M151 149h80m-80 14h46m-46 76h179m-179-18h179m-179-19h179m-179-19h179" fill="none" stroke="#9db9b0" strokeWidth="2" />
-            <path d="M170 239v-29h24v29m17 0v-43h24v43m17 0v-52h24v52m17 0v-74h24v74" fill="#6e9b97" />
-            <path className="about-art-chart" d="m170 204 42-15 34 4 40-25 36-19" fill="none" stroke="#a96239" strokeWidth="4" pathLength="1" strokeLinecap="round" />
-            <path d="M114 276h252l29 16q-10 15-34 15H119q-24 0-34-15Z" fill="#63878d" />
-            <path d="M210 282h60l7 8h-74Z" fill="#b3cfca" />
-          </g>
-          <g className="about-art-enter about-art-delay">
-            <path d="M62 317q46-28 104-5 43-30 93-17l-13 53q-51-7-81 10-48-23-106-10Z" fill="#fff1cd" stroke="#426f78" strokeWidth="3" />
-            <path d="m165 356 1-43m-86 9q36-13 71 2m-73 12q36-8 73 0m28-13q31-17 60-16m-62 27q31-15 59-15" fill="none" stroke="#a09275" strokeWidth="2" />
-            <path d="m272 344 72-34 5 10-72 34-13 1Z" fill="#c8794f" />
-          </g>
-          <g className="about-art-enter about-art-last">
-            <path d="M385 271h39v52q-19 11-39 0Z" fill="#c67d57" />
-            <ellipse cx="404.5" cy="271" rx="19.5" ry="6" fill="#f1c38d" />
-            <path d="M399 269v-25m11 24 6-27" stroke="#213e50" strokeWidth="3" strokeLinecap="round" />
           </g>
         </>
       )}

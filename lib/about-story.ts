@@ -1,11 +1,11 @@
 ﻿export const aboutStory = {
-  headline: ['A Mother’s Determination.', 'A Son’s Beginning.', 'A Family’s Dairy Journey.'],
+  headline: ['A ’s Dairy Journey.'],
   summary: 'What began as a family effort in 2018 grew through patience, quality, supervision, and the trust of the people we served.',
   origin: {
     heading: 'A Beginning Built on Family.',
     paragraphs: [
-      'In the early days of 2018, while K. Tharun Kumar was stepping into college, a new journey was beginning at home.',
-      'Together with his mother, he entered the dairy business with a simple purpose: to build a dependable source of income for the family while creating something that could grow through honest work and customer trust.',
+      'Our family started RSS Milk & Dairy Products in 2018 to earn a steady living.',
+      'We built the dairy by paying attention to each batch and listening to our customers.',
     ],
     image: '/images/story/family-dairy-beginning.webp',
     alt: 'A steel milk churn, measuring jug and notebook on a worktop in soft morning light',
@@ -30,19 +30,9 @@
     heading: 'One Journey',
     paragraphs: [
       'Behind every growing family business is a story of people who kept showing up.',
-      'For RSS Milk & Dairy Products, the journey began with a mother and son working through the early challenges together, learning, adapting, supervising, and building trust one customer at a time.',
+      'Our family worked together to keep quality consistent and earn our ’ trust.',
     ],
   },
-};
-
-export const aboutEducation = {
-  name: 'K. Tharun Kumar',
-  heading: 'From the Family Business to the Next Chapter.',
-  summary: 'Alongside the family business, Tharun completed his BCA at Madras Christian College and his M.Sc. in Data Science at Hindustan University. His journey brings together the practical values of a family-run business and an interest in what education, technology, and data can make possible.',
-  degrees: [
-    { title: 'BCA', school: 'Madras Christian College (MCC)' },
-    { title: 'M.Sc. Data Science', school: 'Hindustan University' },
-  ],
 };
 
 export const aboutTimeline = [
